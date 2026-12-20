@@ -1,3 +1,9 @@
+import Hero from "./Sections/Hero";
+
 export default function Home() {
-  return <main />;
+  return (
+    <main>
+      <Hero />
+    </main>
+  );
 }
