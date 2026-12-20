@@ -1,5 +1,6 @@
 import Hero from "./Sections/Hero";
 import About from "./Sections/About";
+import Experience from "./Sections/Experience";
 import Projects from "./Sections/Projects";
 
 export default function Home() {
@@ -7,6 +8,7 @@ export default function Home() {
     <main>
       <Hero />
       <About />
+      <Experience />
       <Projects />
     </main>
   );
